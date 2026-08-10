@@ -1,5 +1,7 @@
 # samba-ad
 
+> Aucune IA utilisée / No AI used
+
 Bash scripts for Samba Active Directory administration.
 
 - `ad-deluser-complete.sh` — fully removes a user (accepts individual logins or a CSV file)
