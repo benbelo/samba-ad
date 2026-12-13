@@ -1,4 +1,6 @@
 #!/bin/bash
+# This is human-slop, coded by hand before AI
+# Please do not use
 
 while getopts ":m:b:t:e:a:l:g:o:c:*:" option; do
     case "${option}" in

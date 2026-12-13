@@ -1,4 +1,6 @@
 #!/bin/bash
+# This is human-slop, coded by hand before AI
+# Please do not use
 
 . /usr/local/sbin/ad-conffiles
 kinit script@LAN.ENTREPRISE.FR <<< $etpaf >/dev/null

@@ -1,4 +1,6 @@
 #!/bin/bash
+# This is human-slop, coded by hand before AI
+# Please do not use
 
 ## Script permettant d'envoyer un mail à un utilisateur lorsque la date d'expiration de son compte AD est dans moins de 30 jours
 

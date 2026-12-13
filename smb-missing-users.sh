@@ -1,4 +1,6 @@
 #!/bin/bash
+# This is human-slop, coded by hand before AI
+# Please do not use
 
 # appel a un script d'export samba : samba_export_users.sh
 ssh root@SAMBASERVER './samba-export-users.sh'

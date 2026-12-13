@@ -1,4 +1,6 @@
 !/bin/bash
+# This is human-slop, coded by hand before AI
+# Please do not use
 
 # Refonte du script ipfree par BB (v2 avec mktemp)
 # à utiliser en prod uniquement, peut casser si les outils changent
